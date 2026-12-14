@@ -16,26 +16,15 @@ The current model assumes a geometric background. Physical emergence and experim
 Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
 
 
-## Featured photonics research
-
-- [Coherent Saddle Encoding and Displacement Recovery: Residual-State Criteria and Timing Limits](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/Conjugate_Phase_Geometry_AIP_Advances.pdf) — latest consolidated manuscript package, posted November 26, 2026. Prepared as a proposed editorial replacement. [Status and reproducibility](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/README.txt) · [Verification record](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/verification.json).
-- [SEFI Photonics Workbench](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/research/photonic-workbench) — locally runnable dual-rail optical simulator and matched controls.
-- [Earlier saddle-coordinate rough draft](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/tree/research/saddle-manuscript/saddle-quantum-recovery-draft) — retained for provenance.
-
-The latest manuscript reports mathematical and computational results for specified channels. Its optical mapping is a proposal. Matched controls support established subsystem protection without demonstrating an advantage from saddle curvature.
-
 ## Featured research videos
 
 ### Watch on YouTube
 
-- [Geometric Photonic Quantum Error Correction — narrated abstract](https://youtu.be/ICITJzIhq30)
 - [Single Entity Field Interpretation — graphical abstract](https://youtu.be/OifuoTEW7PI)
 - [Unified Geometric Field Theory — research video abstract](https://youtu.be/j3l01r9OOj8)
 
 
-[![Narrated photonics research abstract](https://raw.githubusercontent.com/JasonSEFIDEFI/SEFI-Manuscripts/main/media/video-abstracts/photonics_poster.png)](https://youtu.be/ICITJzIhq30)
 
-**[Watch or download all three graphical abstracts](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/tree/main/media/video-abstracts)** — narrated photonic error-correction proposal, Single Entity Field Interpretation graphical abstract, and unified geometric field research overview. Independent research proposals and illustrative models; not accepted publications or experimental confirmations.
 
 
 ## Overview  
@@ -80,7 +69,6 @@ Displacement-based warp-field model applying SEFI/DEFI/GWFM identity-space forma
 ### **Photonic QEC**  
 Historical geometric photonic recovery proposals and submission material.
 - `warp-sefi/photonic-qec/photonic-qec.tex` — early draft, text only.
-- `photonic-qec-full/` — the complete manuscript with all figures and submission package (cover letter, alt text), *Geometric Photonic Quantum Error Correction via SEFI, GWFM, and DEFI* (**ADV26-AR-04574**). `named-figures/` holds descriptively-named duplicates of the same figures for display purposes.
 
 ---
 
