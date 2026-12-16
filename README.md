@@ -10,7 +10,11 @@ This repository preserves manuscripts, LaTeX sources, figures and related resear
 
 ## Begin with current work
 
-- [Geometry-dependent quantum recovery](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) — current exact model-specific certificate; manuscript deposit pending.
+<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/54994877645af3b1de3e001b54b78e431ac64ea3/assets/geometry-aware-qec/qec-highlight.webp" alt="Geometry-aware quantum error correction article highlight" width="780"></p>
+
+*AI-assisted artwork from the current private perspective draft. Its public summary and technical research certificate are linked below; full drafts remain private.*
+
+- [Geometry-dependent quantum recovery](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) — current exact model-specific certificate; full technical working manuscript private for academic review.
 - [Geometry as a design principle for scalable QEC](https://github.com/JasonSEFIDEFI/Research/blob/main/Geometric-QEC/README.md) — faculty consultation perspective, not a demonstrated scaling result.
 - [Current mathematical direction](https://github.com/JasonSEFIDEFI/SEFI-PY) · [Frozen foundational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md) — future manuscript development based on conditional results and obstructions.
 
@@ -37,3 +41,7 @@ Videos and candidate figures illustrate research models and proposals. They are 
 
 ---
 [Previous README (preserved in Git history)](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/45a364a712e60a4f085402f4edc44683ed4b3915/README.md). · [Research programme](https://github.com/JasonSEFIDEFI/Research)
+
+## Rights and attribution
+
+See the existing [research license](LICENSE); commercial use requires prior written permission. Linked images and dependencies retain their specific terms. [Rights, image credits and licensing](https://github.com/JasonSEFIDEFI/Research/blob/main/RIGHTS_AND_LICENSING.md).
