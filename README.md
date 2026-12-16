@@ -1,99 +1,39 @@
-> **Start here — SEFI research programme:** [Purpose, research map, evidence and publication status](https://github.com/JasonSEFIDEFI/Research/blob/main/RESEARCH_PROGRAMME.md). This repository is one part of the wider independent programme; its specific claims and limitations are documented below.
+# SEFI | Manuscripts and research archive
 
-> **Current research — December 2026:** [Geometry-dependent quantum recovery: start here](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md). Includes exact results, frozen computational evidence and Windows/Linux/macOS reproduction instructions. Working research, not peer-reviewed or institutionally endorsed.
+**Jason Duran Dutton · Author manuscripts, source files, and dated revisions**
 
-# SEFI Manuscripts
+This repository preserves manuscripts, LaTeX sources, figures and related research materials. A public file, submission package, or historical manuscript is not evidence of journal acceptance. Use the [publication register](https://github.com/JasonSEFIDEFI/Research/blob/main/PUBLICATION_REGISTER.md) for current documented status.
 
-## Current mathematical direction and manuscript development
+<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/SEFI-Manuscripts/45a364a712e60a4f085402f4edc44683ed4b3915/media/video-abstracts/photonics_poster.png" alt="Photonic quantum error correction graphical abstract" width="740"></p>
 
-The foundational audit now prioritizes exact constrained Hamiltonian reduction, conditional canonical reconstruction, Gram realizability and higher-order compatibility obstructions. Future manuscripts should present these bounded results with explicit assumptions and proof review, separately from historical physical interpretations and photonic recovery studies.
+*Original proposed photonic geometry — historical graphical abstract, not a hardware result.*
 
-[Current mathematical research and roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY/pull/14) · [Published foundational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md)
+## Begin with current work
 
-The current model assumes a geometric background. Physical emergence and experimental validation have not been established.
+- [Geometry-dependent quantum recovery](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) — current exact model-specific certificate; manuscript deposit pending.
+- [Geometry as a design principle for scalable QEC](https://github.com/JasonSEFIDEFI/Research/blob/main/Geometric-QEC/README.md) — faculty consultation perspective, not a demonstrated scaling result.
+- [Current mathematical direction](https://github.com/JasonSEFIDEFI/SEFI-PY) · [Frozen foundational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md) — future manuscript development based on conditional results and obstructions.
 
+## Manuscript archive by subject
 
-**SEFI Research — Scientific Engineering and Field Integration**
+| Topic | Author material |
+|---|---|
+| Geometric worldline foundations | [GWFM](gwfm/) |
+| Original Single Entity Field Interpretation | [SEFI](sefi/) · [Historical canon](canon/) |
+| Dynamic Entity Field Integration and unified framework proposals | [DEFI](DEFI/) · [Unified manuscripts](unified/) |
+| Photonic quantum error correction | [Historical submission package](photonic-qec-full/) · [Saddle recovery draft](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/tree/research/saddle-manuscript/saddle-quantum-recovery-draft) |
+| Identity-space and DNA-related geometry | [SEFI Space](sefi-space/) · [SEFI DNA](sefi-dna/) |
+| Warp geometry | [Warp-SEFI](warp-sefi/) |
+| Conjugate phase geometry | [PDF](Conjugate_Phase_Geometry_AIP_Advances.pdf) · [LaTeX](Conjugate_Phase_Geometry_AIP_Advances.tex) |
+| Dated versions, source and review | [Research updates](research-updates/) · [Historical archives](archive/) · [Revision history](revision-history/) · [Verification records](review-verification/) |
 
-Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
+The manuals and historical canon preserve the author's hypothesis language. The current programme does not treat those hypotheses as established physical laws. Linked model results have their own assumptions and evidence.
 
+## Visual introductions
 
-## Featured research videos
+[Graphical abstract archive](media/video-abstracts/) · [Photonic QEC video](https://youtu.be/ICITJzIhq30) · [Original framework video](https://youtu.be/OifuoTEW7PI) · [Illustrated book](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/SEFI%20-%20Illustrated%20Edition.pdf)
 
-### Watch on YouTube
-
-- [Single Entity Field Interpretation — graphical abstract](https://youtu.be/OifuoTEW7PI)
-- [Unified Geometric Field Theory — research video abstract](https://youtu.be/j3l01r9OOj8)
-
-
-
-
-
-## Overview  
-This repository contains the formal manuscripts, LaTeX sources, and canonical layers of the SEFI geometric field framework.  
-SEFI, DEFI, and GWFM together form a unified geometric interpretation of field behavior, worldline structure, and stability-driven physical architecture.
-
-The repository is organized to reflect the structure of the SEFI canon and its associated manuscripts.
-
----
-
-## Canon Structure  
-### **FIELD ORIGIN**  
-Foundational geometric constraints establishing the origin conditions of fields.
-
-### **FIELD AUTHORSHIP**  
-Rules governing how fields generate, propagate, and maintain identity.
-
-### **FIELD SOVEREIGNTY**  
-Stability principles determining how fields preserve autonomy and resist collapse.
-
-### **WARP:EXPRESSION**  
-Geometric warp behavior and its consequences for field encoding and transformation.
+Videos and candidate figures illustrate research models and proposals. They are not peer-reviewed validation or proof of a physical mechanism.
 
 ---
-
-## Manuscripts  
-### **GWFM — Geometric Worldline Field Model**  
-Final submitted manuscript (August 28, 2026).  
-Includes PDF and full LaTeX source.
-
-### **SEFI — Single Entity Field Interpretation**  
-Primary manuscript establishing the SEFI framework.
-
-### **DEFI — Dynamic Entity Field Integration**  
-Companion manuscript, introduced in *Unified Geometric Field Theory from Worldline and Identity-Space Invariants*, extending SEFI/GWFM into a single unifying transformation operator.
-
-### **Warp-SEFI**  
-Displacement-based warp-field model applying SEFI/DEFI/GWFM identity-space formalism to a conceptual capsule-geometry vehicle.
-- `warp-sefi/warp-sefi.tex` — early conceptual essay, *WARP:SEFI: Geometric Warp Theory for Identity-Preserving Transformation*.
-- `warp-sefi/aip-advances-submission/` — the formal submission manuscript, *Displacement-Engineered Warp Fields: Tic-Tac Geometry, Stability Surfaces, and Identity-Space Confinement*, prepared for AIP Advances.
-
-### **Photonic QEC**  
-Historical geometric photonic recovery proposals and submission material.
-- `warp-sefi/photonic-qec/photonic-qec.tex` — early draft, text only.
-
----
-
-## Repository Layout  
-- `canon/` — Foundational SEFI Canon layer documents (Field Origin, Field Authorship, Field Sovereignty, Warp:Expression).
-- `sefi/` — Core SEFI manuscript sources.
-- `sefi-dna/` — SEFI DNA / extended identity-layer manuscripts.
-- `sefi-space/` — SEFI Space identity-geometry manuscript.
-- `gwfm/` — Geometric Worldline Field Model manuscript.
-- `unified/` — Unified Geometric Field Theory manuscript (SEFI + DEFI + GWFM), submitted to *Journal of Mathematical Physics*. Includes `unifiying_with_figures.pdf`, a figure-embedded rendition, and `Highlight.jpg`, its graphical summary figure.
-- `warp-sefi/` — Warp-field manuscript and the draft photonic QEC manuscript derived from SEFI/GWFM/DEFI.
-- `photonic-qec-full/` — Complete photonic QEC manuscript, figures, and submission package.
-
-## SEFI — Illustrated Edition
-
-[Read or download the illustrated book (PDF)](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/SEFI%20-%20Illustrated%20Edition.pdf) — posted December 11, 2026. [Edition details and 21 illustrations](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/tree/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI) · [Earlier textbook editions](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/README.md).
-
-An illustrated author manuscript presenting the original Single Entity Field Interpretation and conceptual field models. Current mathematical results and their assumptions remain documented separately in SEFI-PY.
-
-## Research synchronization - October 18, 2026
-
-- [Manuscript archive and author-review drafts](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/RESEARCH-UPDATE-2026-10-18.md).
-- [New simulations, assumptions, and reproducible calculations](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/main/research/2026-10-18).
-- [Book manuscripts and early source material](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content).
-
-These are research drafts and computational studies, not confirmations of new physics, a working propulsion engine, journal acceptance, or a doctoral award. Prior versions and submission history remain distinct. Existing draft pull requests are retained for review.
+[Previous README (preserved in Git history)](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/45a364a712e60a4f085402f4edc44683ed4b3915/README.md). · [Research programme](https://github.com/JasonSEFIDEFI/Research)
